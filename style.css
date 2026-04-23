@@ -1,0 +1,218 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-color: #0a0e14;
+  --accent-gold: #ffcc33;
+  --accent-blue: #4a90e2;
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --text-primary: #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.6);
+  --font-main: 'Outfit', sans-serif;
+  --font-accent: 'Lexend', sans-serif;
+}
+
+body {
+  background: var(--bg-color);
+  overflow: hidden;
+  font-family: var(--font-main);
+  color: var(--text-primary);
+}
+
+#scene {
+  width: 1920px;
+  height: 1080px;
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+#background {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://skoop-dev-code-agent.s3.us-east-1.amazonaws.com/skoop-n8n-continue%2Faigen-1776934542508%2Fassets%2Fatmospheric_weather_bg-1776934633142.png');
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  filter: brightness(0.8);
+}
+
+#effects-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+#rain-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.raindrop {
+  fill: rgba(200, 220, 255, 0.4);
+}
+
+#sun-container {
+  position: absolute;
+  top: 50px;
+  right: 50px;
+  width: 400px;
+  height: 400px;
+  filter: blur(2px);
+}
+
+#products-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  padding: 80px;
+  gap: 60px;
+}
+
+#spotlight-container {
+  flex: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spotlight-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: 40px;
+  width: 900px;
+  height: 800px;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.4);
+}
+
+.spotlight-image {
+  width: 100%;
+  height: 450px;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 50px rgba(0,0,0,0.5));
+}
+
+.spotlight-info {
+  text-align: center;
+  width: 100%;
+}
+
+.spotlight-name {
+  font-family: var(--font-accent);
+  font-size: 72px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  margin-bottom: 10px;
+  background: linear-gradient(to bottom, #fff, #aaa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.spotlight-price {
+  font-size: 48px;
+  font-weight: 300;
+  color: var(--accent-gold);
+  margin-bottom: 20px;
+}
+
+.spotlight-meta {
+  font-size: 24px;
+  color: var(--text-secondary);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+#forecast-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+}
+
+.forecast-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(15px);
+  border: 1px solid var(--glass-border);
+  border-radius: 25px;
+  height: 250px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  transition: transform 0.3s ease;
+}
+
+.forecast-image {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+}
+
+.forecast-info {
+  flex: 1;
+}
+
+.forecast-name {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.forecast-price {
+  font-size: 24px;
+  color: var(--accent-blue);
+}
+
+#overlay-layer {
+  position: absolute;
+  top: 80px;
+  left: 80px;
+  right: 80px;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+.weather-info {
+  border-left: 4px solid var(--accent-gold);
+  padding-left: 20px;
+}
+
+.location {
+  font-family: var(--font-accent);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.condition {
+  font-size: 18px;
+  color: var(--text-secondary);
+  margin-top: 5px;
+}
+
+.date-time {
+  font-family: var(--font-accent);
+  font-size: 32px;
+  font-weight: 300;
+  text-align: right;
+}

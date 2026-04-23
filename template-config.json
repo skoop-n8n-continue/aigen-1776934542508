@@ -1,0 +1,36 @@
+{
+  "template_id": "atmosphere_weather_showcase_001",
+  "name": "Atmosphere: Weather Edition",
+  "created_at": "2026-04-23T10:00:00Z",
+  "version": "1.0.0",
+  "theme": {
+    "style": "Modern Weather App",
+    "description": "High-end cinematic weather-themed product showcase with animated rain, sun rays, and glassmorphism elements.",
+    "colors": ["#0a0e14", "#ffcc33", "#4a90e2", "#ffffff"],
+    "mood": "Atmospheric, Professional, Sleek, Dynamic",
+    "tags": ["weather", "glassmorphism", "cinematic", "premium"]
+  },
+  "capabilities": {
+    "products_per_cycle": 4,
+    "cycles_through_all_products": true
+  },
+  "animation": {
+    "duration": 10,
+    "fps": 30,
+    "entrance_duration": 2,
+    "idle_duration": 7,
+    "exit_duration": 1,
+    "uses_plugins": ["SplitText", "CustomEase", "MotionPathPlugin"]
+  },
+  "assets": {
+    "background": "https://skoop-dev-code-agent.s3.us-east-1.amazonaws.com/skoop-n8n-continue%2Faigen-1776934542508%2Fassets%2Fatmospheric_weather_bg-1776934633142.png",
+    "overlays": [],
+    "icons": [],
+    "fonts": ["Outfit", "Lexend"]
+  },
+  "technical": {
+    "resolution": "1920x1080",
+    "performance": "optimized",
+    "browser_compatibility": "chrome_latest"
+  }
+}
