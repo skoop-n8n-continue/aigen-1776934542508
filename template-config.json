@@ -1,11 +1,11 @@
 {
   "template_id": "atmosphere_weather_showcase_001",
-  "name": "Atmosphere: Weather Edition",
-  "created_at": "2026-04-23T10:00:00Z",
-  "version": "1.0.0",
+  "name": "Atmosphere: Lahore Weather Showcase",
+  "created_at": "2026-04-23T12:00:00Z",
+  "version": "1.1.0",
   "theme": {
-    "style": "Modern Weather App",
-    "description": "High-end cinematic weather-themed product showcase with animated rain, sun rays, and glassmorphism elements.",
+    "style": "Modern Weather App - Lahore Edition",
+    "description": "High-end cinematic weather-themed product showcase featuring detailed real-time weather data for Lahore, PK.",
     "colors": ["#0a0e14", "#ffcc33", "#4a90e2", "#ffffff"],
     "mood": "Atmospheric, Professional, Sleek, Dynamic",
     "tags": ["weather", "glassmorphism", "cinematic", "premium"]

@@ -242,7 +242,69 @@ function animateCycle(index) {
 
 function startCycle() {
     initWeatherEffects();
+    initDetailedWeather();
     animateCycle(0);
+}
+
+function initDetailedWeather() {
+    const dashboard = document.getElementById('weather-dashboard');
+    const weatherData = {
+        temp: 40,
+        high: 41,
+        low: 24,
+        humidity: 17,
+        wind: '5 mph W',
+        pressure: '1005 hPa',
+        uv: '10 (Very High)',
+        visibility: '2 mi'
+    };
+
+    dashboard.innerHTML = `
+        <div class="weather-main">
+            <div class="current-temp">${weatherData.temp}<span class="temp-unit">°C</span></div>
+            <div class="condition-text">Mostly Cloudy / Haze</div>
+        </div>
+        <div class="weather-details">
+            <div class="detail-item">
+                <span class="detail-label">Humidity</span>
+                <span class="detail-value">${weatherData.humidity}%</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Wind</span>
+                <span class="detail-value">${weatherData.wind}</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Pressure</span>
+                <span class="detail-value">${weatherData.pressure}</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">UV Index</span>
+                <span class="detail-value">${weatherData.uv}</span>
+            </div>
+        </div>
+        <div class="forecast-mini">
+            <div class="forecast-day">
+                <span class="day-name">Fri</span>
+                <span class="day-temp">42° / 26°</span>
+            </div>
+            <div class="forecast-day">
+                <span class="day-name">Sat</span>
+                <span class="day-temp">40° / 25°</span>
+            </div>
+            <div class="forecast-day">
+                <span class="day-name">Sun</span>
+                <span class="day-temp">39° / 24°</span>
+            </div>
+        </div>
+    `;
+
+    gsap.from(dashboard, {
+        x: 100,
+        opacity: 0,
+        duration: 1.5,
+        ease: 'power4.out',
+        delay: 0.5
+    });
 }
 
 window.addEventListener('DOMContentLoaded', loadProducts);
